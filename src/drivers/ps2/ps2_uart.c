@@ -272,7 +272,7 @@ int ps2_uart_configure_pin_scl(gpio_flags_t flags, char *descr) {
     return err;
 }
 
-int ps2_uart_configure_pin_scl_input() { return ps2_uart_configure_pin_scl((GPIO_INPUT), "input"); }
+int ps2_uart_configure_pin_scl_input() { return ps2_uart_configure_pin_scl((GPIO_INPUT | GPIO_PULL_UP), "input"); }
 
 int ps2_uart_configure_pin_scl_output() {
     return ps2_uart_configure_pin_scl((GPIO_OUTPUT_HIGH), "output");
@@ -290,7 +290,7 @@ int ps2_uart_configure_pin_sda(gpio_flags_t flags, char *descr) {
     return err;
 }
 
-int ps2_uart_configure_pin_sda_input() { return ps2_uart_configure_pin_sda((GPIO_INPUT), "input"); }
+int ps2_uart_configure_pin_sda_input() { return ps2_uart_configure_pin_sda((GPIO_INPUT | GPIO_PULL_UP), "input"); }
 
 int ps2_uart_configure_pin_sda_output() {
     return ps2_uart_configure_pin_sda((GPIO_OUTPUT_HIGH), "output");
